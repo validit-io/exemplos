@@ -1,0 +1,29 @@
+name: testes
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  exemplos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: stable
+          cache: false
+      - run: node --test webhooks/node/*.test.mjs && node --check criar-verificacao/node.mjs
+      - run: python3 -m unittest discover -s webhooks/python && python3 -m py_compile webhooks/python/verificar.py criar-verificacao/python.py
+      - run: go vet ./... && go test ./...
+      - run: sh -n criar-verificacao/curl.sh
