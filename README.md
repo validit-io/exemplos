@@ -65,6 +65,6 @@ Achou uma falha? Veja a [política de segurança](SECURITY.md). Não abra issue 
 
 Os exemplos são de **código disponível, não aberto**. Você pode executá-los no sandbox e **copiar e adaptar trechos** para a sua aplicação que se integra à validit. **Não é permitido** republicar os exemplos, vendê-los como produto ou curso, nem usá-los para criar serviço concorrente. O texto completo, em português e inglês, está em [LICENSE](LICENSE).
 
-A plataforma validit é proprietária, e o nome e a marca validit não são licenciados. Veja também [NOTICE](NOTICE) e [CONTRIBUTING.md](CONTRIBUTING.md).
+A plataforma validit é proprietária, e o nome e a marca validit pertencem ao titular e não são licenciados. Veja também [NOTICE](NOTICE) e [CONTRIBUTING.md](CONTRIBUTING.md).
 
-<sub>© 2026 validit. Todos os direitos reservados.</sub>
+<sub>© 2026 Cadu Bezerra ([@ocadubezerra](https://github.com/ocadubezerra)). Todos os direitos reservados. validit é marca de seu titular.</sub>
