@@ -1,21 +1,116 @@
-MIT License
+# Licença de Uso validit — Exemplos
 
-Copyright (c) 2026 validit
+**Versão 1.0 · SPDX: `LicenseRef-validit-Examples-1.0`**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+> Código disponível para consulta e integração. **Não é uma licença de código aberto.**
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Copyright © 2026 validit. Todos os direitos reservados.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Ao baixar, copiar ou usar este conjunto de exemplos, Você concorda com os termos abaixo. Se não concordar, não o use.
+
+## 1. Definições
+
+- **Software**: o código, a documentação e os demais arquivos deste repositório de exemplos, em original ou modificado.
+- **validit**: a titular dos direitos sobre o Software e sobre a Plataforma.
+- **Plataforma**: a API, o console e os serviços da validit.
+- **Termos**: os termos de uso da Plataforma, em <https://validit.io/termos/>.
+- **Você**: a pessoa ou a empresa que usa o Software.
+
+## 2. O que Você pode fazer
+
+A validit concede a Você uma licença limitada, pessoal, não exclusiva, intransferível, revogável e sem direito de sublicenciar para:
+
+1. baixar e ler o código;
+2. executar os exemplos contra o ambiente de testes (Sandbox) da Plataforma;
+3. **copiar e adaptar trechos** dos exemplos para dentro de uma aplicação sua que se integra à Plataforma. Essa aplicação pode ter código fechado.
+
+Tudo isso só vale enquanto Você tiver conta ativa na Plataforma e cumprir os Termos.
+
+## 3. O que Você não pode fazer
+
+Sem autorização escrita da validit, é proibido:
+
+1. **publicar, distribuir, espelhar ou hospedar** os exemplos, inteiros ou em grande parte, original ou modificados, em repositório, registro de pacotes, site, curso ou qualquer outro meio;
+2. **vender, alugar, licenciar ou explorar comercialmente** os exemplos como produto, modelo, curso ou serviço próprio;
+3. usar o código para criar, treinar, comparar ou operar um serviço que **concorra** com a Plataforma, ou para acessá-la de modo que contorne limites, autenticação, cobrança ou controles de segurança;
+4. **remover ou alterar** avisos de direitos autorais, de marca ou de licença dos arquivos que Você redistribuir internamente;
+5. usar o conteúdo para **treinar, ajustar ou avaliar modelos de inteligência artificial**, ou para montar bases de dados de código.
+
+## 4. Cópias (forks) no GitHub
+
+Os termos do GitHub permitem ver e copiar (fork) repositórios públicos dentro do próprio GitHub. Essa possibilidade técnica **não amplia esta licença**: um fork serve apenas para visualização e para propor correções à validit por pull request.
+
+## 5. Contribuições
+
+Não aceitamos contribuições externas de código. Se Você enviar algo mesmo assim (pull request, issue, trecho de código), concede à validit uma licença perpétua, mundial, gratuita, irrevogável e sublicenciável para usar, modificar e distribuir o material, e declara ter o direito de fazê-lo. A validit não tem obrigação de aceitar nem de responder.
+
+## 6. Marca
+
+Esta licença não concede nenhum direito sobre o nome, o logotipo e a marca validit.
+
+## 7. Titularidade
+
+O Software é protegido pela legislação de direitos autorais e de programas de computador (Leis 9.610/1998 e 9.609/1998) e por tratados internacionais. Todos os direitos que não foram concedidos expressamente ficam reservados à validit.
+
+## 8. Sem garantia
+
+O Software é fornecido **no estado em que se encontra**, sem garantia de qualquer tipo, na máxima extensão permitida pela lei. A API v1 está em prévia fechada e pode mudar.
+
+## 9. Limitação de responsabilidade
+
+Na máxima extensão permitida pela lei, a validit não responde por danos indiretos, lucros cessantes ou perda de dados decorrentes do uso do Software. Nada aqui limita uma responsabilidade que a lei não permita limitar.
+
+## 10. Vigência e rescisão
+
+Esta licença vale até ser rescindida. Ela termina automaticamente se Você violar qualquer cláusula ou se o seu acordo com a Plataforma terminar. Ao terminar, Você deve parar de usar o Software e apagar todas as cópias. As cláusulas 3 a 11 continuam valendo depois da rescisão.
+
+## 11. Lei e foro
+
+Esta licença é regida pela lei brasileira. Fica eleito o foro da comarca da sede da validit, ressalvado o foro do consumidor quando a lei o impuser.
+
+## 12. Autorização e contato
+
+Para pedir autorização para algo que esta licença proíbe, escreva para **admin@validit.io**.
+
+---
+
+# English version (courtesy translation; the Portuguese text prevails)
+
+**validit Use License — Examples · Version 1.0 · SPDX: `LicenseRef-validit-Examples-1.0`**
+
+> Source-available for reading and integration. **This is not an open-source license.**
+
+Copyright © 2026 validit. All rights reserved.
+
+**1. Definitions.** "Software" is the code, documentation and other files of this examples repository, original or modified. "validit" holds the rights in the Software and the Platform (API, console and services). "Terms" are the Platform terms of use at <https://validit.io/termos/>. "You" is the person or company using the Software.
+
+**2. Grant.** validit grants You a limited, personal, non-exclusive, non-transferable, revocable, non-sublicensable license to:
+1. download and read the code;
+2. run the examples against the Platform's test environment (Sandbox);
+3. **copy and adapt snippets** into an application of Yours that integrates with the Platform. That application may be closed-source.
+This applies only while You hold an active Platform account and comply with the Terms.
+
+**3. Restrictions.** Without validit's written permission, You may not:
+1. **publish, distribute, mirror or host** the examples, in whole or in substantial part, original or modified, in any repository, package registry, website, course or other medium;
+2. **sell, rent, license or commercially exploit** the examples as Your own product, template, course or service;
+3. use the code to build, train, benchmark or operate a service that **competes** with the Platform, or to access the Platform in a way that bypasses its limits, authentication, billing or security controls;
+4. **remove or alter** copyright, trademark or license notices in files You redistribute internally;
+5. use the content to **train, fine-tune or evaluate AI models**, or to build code datasets.
+
+**4. GitHub forks.** GitHub's terms allow viewing and forking public repositories inside GitHub. That technical ability does not widen this license: a fork is for viewing and for proposing fixes to validit by pull request only.
+
+**5. Contributions.** External code contributions are not accepted. Anything You send anyway is licensed to validit on a perpetual, worldwide, royalty-free, irrevocable, sublicensable basis, and You represent that You may do so.
+
+**6. Trademarks.** No rights are granted in the validit name, logo or marks.
+
+**7. Ownership.** All rights not expressly granted are reserved to validit.
+
+**8. No warranty.** The Software is provided "as is", without warranty of any kind, to the maximum extent permitted by law. The API v1 is in closed preview and may change.
+
+**9. Limitation of liability.** To the maximum extent permitted by law, validit is not liable for indirect damages, lost profits or data loss arising from use of the Software. Nothing here limits liability that cannot be limited by law.
+
+**10. Term.** This license lasts until terminated. It ends automatically if You breach any clause or if Your agreement with the Platform ends. Upon termination You must stop using the Software and delete all copies. Sections 3 to 11 survive termination.
+
+**11. Governing law.** Brazilian law governs. Venue: the courts of validit's seat, subject to mandatory consumer venue rules.
+
+**12. Contact.** To request permission for anything restricted here: admin@validit.io.

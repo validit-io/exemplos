@@ -1,10 +1,26 @@
-# Exemplos de integração da validit
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+    <img alt="validit: verificação de identidade, com decisão e motivo." src=".github/assets/banner-light.svg" width="100%">
+  </picture>
+</p>
 
-[validit](https://validit.io) é uma plataforma brasileira de verificação de identidade (KYC): documento, selfie com prova de vida, CPF, PEP e sanções em uma API, com decisão e motivo.
+<h1 align="center">Exemplos de integração da validit</h1>
 
+<p align="center">
+  <a href="https://validit.io">validit</a> é uma plataforma brasileira de verificação de identidade (KYC): documento, selfie com prova de vida, CPF, PEP e sanções em uma API, com decisão e motivo.
+</p>
+
+<p align="center">
+  <a href="https://github.com/validit-io/exemplos/actions/workflows/testes.yml"><img alt="testes" src="https://github.com/validit-io/exemplos/actions/workflows/testes.yml/badge.svg"></a>
+  &nbsp;·&nbsp; <a href="https://validit.io/docs/">Documentação</a>
+  &nbsp;·&nbsp; <a href="https://validit.io/precos/">Preços</a>
+  &nbsp;·&nbsp; <a href="https://validit.io/blog/">Blog</a>
+  &nbsp;·&nbsp; <a href="SECURITY.md">Segurança</a>
+</p>
+
+> [!NOTE]
 > A API v1 está em **prévia fechada**. O sandbox é grátis e o acesso é liberado pelo time: [fale conosco](https://validit.io/contato/). Endpoints e campos podem mudar até o lançamento.
-
-[Documentação](https://validit.io/docs/) · [Preços](https://validit.io/precos/) · [Blog](https://validit.io/blog/)
 
 ## O que há aqui
 
@@ -43,8 +59,12 @@ go test ./...
 
 ## Segurança
 
-Achou uma falha? Veja [SECURITY.md](SECURITY.md). Não abra issue com detalhes.
+Achou uma falha? Veja a [política de segurança](SECURITY.md). Não abra issue pública com detalhes.
 
 ## Licença
 
-Os exemplos deste repositório usam a licença [MIT](LICENSE). A plataforma validit é proprietária, e o nome e a marca validit não são licenciados.
+Os exemplos são de **código disponível, não aberto**. Você pode executá-los no sandbox e **copiar e adaptar trechos** para a sua aplicação que se integra à validit. **Não é permitido** republicar os exemplos, vendê-los como produto ou curso, nem usá-los para criar serviço concorrente. O texto completo, em português e inglês, está em [LICENSE](LICENSE).
+
+A plataforma validit é proprietária, e o nome e a marca validit não são licenciados. Veja também [NOTICE](NOTICE) e [CONTRIBUTING.md](CONTRIBUTING.md).
+
+<sub>© 2026 validit. Todos os direitos reservados.</sub>
