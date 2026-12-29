@@ -20,7 +20,7 @@
 </p>
 
 > [!NOTE]
-> A API v1 está em **prévia fechada**. O sandbox é grátis e o acesso é liberado pelo time: [fale conosco](https://validit.io/contato/). Endpoints e campos podem mudar até o lançamento.
+> O cadastro é aberto e o sandbox é grátis: [crie a sua conta](https://console.validit.io/cadastro) e uma chave `sk_test_`. A API v1 está em prévia: nomes e campos ainda podem mudar.
 
 ## O que há aqui
 
@@ -44,6 +44,8 @@ go run ./criar-verificacao/go
 ```
 
 A resposta traz o `capture_url`, a página onde a pessoa faz a captura. Para repetir o mesmo pedido com segurança, mantenha a mesma `Idempotency-Key`; para um pedido novo, use outra.
+
+Prefere um SDK? Use o [`validit-go`](https://github.com/validit-io/validit-go) (`go get github.com/validit-io/validit-go`) ou o [`validit-node`](https://github.com/validit-io/validit-node) (`npm install @validit/node`).
 
 ## Conferir um webhook
 
