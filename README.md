@@ -16,6 +16,7 @@
   &nbsp;·&nbsp; <a href="https://validit.io/docs/">Documentação</a>
   &nbsp;·&nbsp; <a href="https://validit.io/precos/">Preços</a>
   &nbsp;·&nbsp; <a href="https://validit.io/blog/">Blog</a>
+  &nbsp;·&nbsp; <a href="https://validit.io/discord">Discord</a>
   &nbsp;·&nbsp; <a href="SECURITY.md">Segurança</a>
 </p>
 
